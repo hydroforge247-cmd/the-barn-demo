@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en-ZA" class="intro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Barn, Vanderbijlpark | Small Wedding and Function Venue</title>
+<meta name="description" content="The Barn in Vanderbijlpark: a rustic barn venue for small weddings, kitchen teas, baby showers and birthdays of up to 60 guests. Phone Amelia: 082 453 5814.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3eee5">
+<link rel="canonical" href="https://www.barnvaal.co.za/">
+<meta property="og:title" content="The Barn, Vanderbijlpark: where memories are made">
+<meta property="og:description" content="A rustic barn venue on Vaal Drive for up to 60 guests: fairy lights, crystal chandeliers, long tables and Tiffany chairs.">
+<meta property="og:image" content="img/hero.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 30 32 8l28 22v26H4z' fill='%23f4efe6' stroke='%232a211b' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M22 56V36h20v20M22 36l20 20M42 36 22 56' fill='none' stroke='%232a211b' stroke-width='3'/%3E%3Cpath d='M28 4h8v6h-8z' fill='%239e2b25'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<script>
+/* theme before first paint: ?theme=, then remembered choice, then SA clock (night 18:00-06:00) */
+(function(){var d=document.documentElement,q=new URLSearchParams(location.search).get('theme'),s=null;
+try{s=localStorage.getItem('barn-theme')}catch(e){}
+var h=+new Intl.DateTimeFormat('en-ZA',{hour:'numeric',hour12:false,timeZone:'Africa/Johannesburg'}).format(new Date());
+var t=(q==='night'||q==='day')?q:(s||((h>=18||h<6)?'night':'day'));d.dataset.theme=t;
+setTimeout(function(){d.classList.remove('intro')},60000);})();
+</script>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["LocalBusiness","EventVenue"],"name":"The Barn (Vanderbijlpark)","alternateName":"The Barn Vaal","description":"Rustic wooden barn venue for small weddings, kitchen teas, baby showers, birthdays, christenings, year-end functions, conferences and workshops of up to 60 guests.","url":"https://www.barnvaal.co.za/","telephone":"+27824535814","email":"amelia@barnvaal.co.za","image":"img/hero.webp","maximumAttendeeCapacity":60,"address":{"@type":"PostalAddress","streetAddress":"7 Vaal Drive, Mantervrede AH (corner of Vaal and Hally Road)","addressLocality":"Vanderbijlpark","postalCode":"1911","addressRegion":"Gauteng","addressCountry":"ZA"},"geo":{"@type":"GeoCoordinates","latitude":-26.7231622,"longitude":27.8166115},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"16:00"}],"sameAs":["https://www.facebook.com/VaalVenue/"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wheelchair access","value":true},{"@type":"LocationFeatureSpecification","name":"Secure parking","value":true},{"@type":"LocationFeatureSpecification","name":"Baby changing","value":true}]}
+</script>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<!-- LOADER: the barn at dusk; the fan-light panes are the % counter -->
+<div id="loader" role="status" aria-live="polite">
+  <canvas id="ldc" aria-hidden="true"></canvas>
+  <span class="ld-brand" aria-hidden="true"><svg viewBox="0 0 120 64"><use href="#i-barn"/></svg><b>The Barn</b></span>
+  <p class="ld-count"><span id="ldn">0</span><small>%</small></p>
+  <p class="ld-line">Lighting the barn</p>
+</div>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- HEADER: the gable. Progress runs along the eaves to the ribbon -->
+<header class="gable" id="top-bar">
+  <svg class="eaves" viewBox="0 0 1000 24" preserveAspectRatio="none" aria-hidden="true">
+    <path class="eave-base" d="M0 23 L500 1 L1000 23"/>
+    <path class="eave-fill eave-l" d="M0 23 L500 1" pathLength="1"/>
+    <path class="eave-fill eave-r" d="M1000 23 L500 1" pathLength="1"/>
+  </svg>
+  <nav class="nav nav-l" aria-label="Main">
+    <a href="#events" data-spy="events">Events</a>
+    <a href="#inside" data-spy="inside">Inside</a>
+    <a href="#doors" data-spy="doors">Gallery</a>
+  </nav>
+  <a class="brand" href="#top" aria-label="The Barn, back to the top">
+    <svg class="brand-mark" viewBox="0 0 120 64" aria-hidden="true"><use href="#i-barn"/></svg>
+    <span class="brand-word" aria-hidden="true">The Barn</span>
+  </a>
+  <div class="nav nav-r">
+    <a href="#words" data-spy="words">Reviews</a>
+    <button class="lamp-toggle" type="button" role="switch" aria-checked="false" aria-label="Fairy lights (evening look)">
+      <span class="lt-track" aria-hidden="true"><svg class="lt-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-string" viewBox="0 0 30 16"><use href="#i-string"/></svg><span class="lt-knob"><svg class="lt-k-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-k-bulb" viewBox="0 0 24 24"><use href="#i-bulb"/></svg></span></span>
+      <span class="lt-label"><span class="lt-day">Day</span><span class="lt-night">Fairy lights</span></span>
+    </button>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/27824535814?text=Hi%20Amelia%2C%20I%27d%20like%20to%20ask%20about%20The%20Barn." data-wa>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3a7.9 7.9 0 1 1 6.9 3.7zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="barndoor"><span class="mb-bars" aria-hidden="true"><i></i><i></i></span><span>Menu</span></button>
+  <button class="lamp-toggle lamp-mini" type="button" role="switch" aria-checked="false" aria-label="Fairy lights (evening look)">
+    <span class="lt-track" aria-hidden="true"><svg class="lt-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-string" viewBox="0 0 30 16"><use href="#i-string"/></svg><span class="lt-knob"><svg class="lt-k-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-k-bulb" viewBox="0 0 24 24"><use href="#i-bulb"/></svg></span></span>
+  </button>
+</header>
+
+<!-- PHONE MENU: a sliding barn door on its track -->
+<div class="barndoor" id="barndoor" aria-hidden="true" inert>
+  <div class="bd-track" aria-hidden="true"><i class="bd-roller"></i><i class="bd-roller"></i></div>
+  <div class="bd-door">
+    <svg class="bd-brace" viewBox="0 0 100 160" preserveAspectRatio="none" aria-hidden="true"><path d="M4 4h92v152H4z M4 80h92 M4 4l92 76 M4 80l92 76"/></svg>
+    <nav class="bd-links" aria-label="Menu">
+      <a href="#events">Events</a>
+      <a href="#inside">Inside the barn</a>
+      <a href="#doors">Gallery</a>
+      <a href="#words">Reviews</a>
+      <a href="#enquire">Enquire</a>
+      <a href="#visit">Hours and map</a>
+    </nav>
+    <button class="lamp-toggle lamp-menu" type="button" role="switch" aria-checked="false" aria-label="Fairy lights (evening look)">
+      <span class="lt-track" aria-hidden="true"><svg class="lt-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-string" viewBox="0 0 30 16"><use href="#i-string"/></svg><span class="lt-knob"><svg class="lt-k-sun" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="lt-k-bulb" viewBox="0 0 24 24"><use href="#i-bulb"/></svg></span></span>
+      <span class="lt-label"><span class="lt-day">Day</span><span class="lt-night">Fairy lights</span></span>
+    </button>
+    <div class="bd-calls">
+      <a class="btn btn-wa" href="https://wa.me/27824535814?text=Hi%20Amelia%2C%20I%27d%20like%20to%20ask%20about%20The%20Barn." data-wa><span>WhatsApp Amelia</span></a>
+      <a class="btn btn-line" href="tel:+27824535814"><span>Call 082 453 5814</span></a>
+    </div>
+  </div>
+</div>
+<div class="bd-shade" aria-hidden="true"></div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero-head">
+    <p class="eyebrow">The Barn &middot; Vanderbijlpark &middot; Est. 2018</p>
+    <h1 id="h1"><span class="ln"><span>Where memories</span></span> <span class="ln"><span>are made</span></span></h1>
+  </div>
+  <!-- THE BARN FRONT: their doorway on a real sliding-door rail; slide the doors, the hall twinkles inside -->
+  <div class="bf" id="bf">
+    <canvas class="bf-frame" aria-hidden="true"></canvas>
+    <div class="bf-open">
+      <img class="hero-img" src="img/hero.webp" width="3200" height="2132" alt="The hall at The Barn set for a wedding: long tables with white Tiffany chairs, tall white flower arrangements, curtains of fairy lights on the oak walls and crystal chandeliers under white ceiling drapes" fetchpriority="high">
+      <canvas class="hero-gl" aria-hidden="true"></canvas>
+    </div>
+    <i class="bf-spill" aria-hidden="true"></i>
+    <div class="bf-leaf bf-l" aria-hidden="true"><i class="bf-night"></i></div>
+    <div class="bf-leaf bf-r" aria-hidden="true"><i class="bf-night"></i></div>
+    <p class="bf-hint" aria-hidden="true"><svg class="bh-l" viewBox="0 0 32 24"><use href="#i-forge-c" transform="matrix(-1 0 0 1 32 0)"/></svg><span><b>Slide the doors</b> <b>to look inside</b></span><svg class="bh-r" viewBox="0 0 32 24"><use href="#i-forge-c"/></svg></p>
+  </div>
+  <div class="hero-copy">
+    <p class="lede">A wooden barn on a smallholding off Vaal Drive, dressed in fairy lights, crystal chandeliers and white Tiffany chairs, for weddings and celebrations of up to <b class="num">60</b> guests.</p>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/27824535814?text=Hi%20Amelia%2C%20I%27d%20like%20to%20ask%20about%20The%20Barn." data-wa>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp Amelia</span></a>
+      <a class="btn btn-line" href="tel:+27824535814"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>Call 082 453 5814</span></a>
+    </div>
+    <ul class="facts">
+      <li><b class="num">60</b><span>guests at most</span></li>
+      <li><b class="num">4.7</b><span>on Google, 92 reviews</span></li>
+      <li><b class="num">9&ndash;4</b><span>Mon to Sat</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- INSIDE: their own words + what the venue fee includes -->
+<section class="inside" id="inside" aria-labelledby="inside-h">
+  <div class="wrap inside-grid">
+    <div class="inside-say">
+      <p class="eyebrow">Inside the barn</p>
+      <h2 id="inside-h" class="rise"><span>Warm wood, crystal</span> <span>and fairy lights</span></h2>
+      <p class="say">Amelia's idea for The Barn is simple: a day that is special, memorable and unforgettable, and still affordable. Warm wooden finishes, sparkling crystal chandeliers, romantic fairy lights and old-style hospitality.</p>
+      <p class="price-note"><span class="pn-tag">Demo note</span> Venue fee and packages: not published yet. Amelia sends the current price list on WhatsApp.</p>
+    </div>
+    <div class="included">
+      <h3>In the standard venue fee</h3>
+      <ul class="inc-list">
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 6h14M14 6v12M26 6v12M18 6v12M22 6v12M11 18h18l-1 4H12zM13 22l-1 14M27 22l1 14M14 30h12"/></svg><span>Rustic wooden tables and white Tiffany chairs</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8h24v16H8zM12 24l-4 12M28 24l4 12M20 24v12M12 13h16M12 18h10"/></svg><span>A welcome board</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 24h16v10H5zM5 29h16M9 24v10M17 24v10M21 22c2-6 12-6 14 0v12H21zM23 26h10M23 30h10"/></svg><span>Wooden crates and grass bales for decor</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 5h16v30H12zM20 25m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M20 12m-2.5 0a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/></svg><span>A sound system</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 7 9v9c0 9 6 15 13 18 7-3 13-9 13-18V9zM16 14h5a3.5 3.5 0 0 1 0 7h-5M16 12v15"/></svg><span>Secure parking</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M17 7m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0M17 12v11h9l4 9M17 17h8M13 18a9 9 0 1 0 12 12"/></svg><span>Disability access</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 20h28v4H6zM9 24v10M31 24v10M14 16m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0M17 18h11l2 2"/></svg><span>A baby changing station</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34 22 20M22 20l4-10 4 4-10 4M30 30m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M10 10m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg><span>Country-fair garden games</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS: their own garden signpost, in 3D -->
+<section class="events" id="events" aria-labelledby="events-h">
+  <div class="wrap">
+    <p class="eyebrow">What we host</p>
+    <h2 id="events-h" class="rise"><span>Which way is</span> <span>your day?</span></h2>
+    <p class="sub">The signpost in The Barn's garden points to the Secret Garden, the Outhouses and the Barn. This one points to every kind of day Amelia hosts. Turn it, then tap an arm.</p>
+  </div>
+  <div class="wrap post-grid">
+    <div class="post-stage">
+      <canvas class="post-gl" role="img" aria-label="A wooden signpost with an arm for each kind of event; drag to turn it and tap an arm to choose"></canvas>
+      <img class="post-poster" src="img/signpost.webp" width="1090" height="1600" alt="The real wooden signpost in The Barn's garden, with arms pointing to Texas, the Secret Garden, the Outhouses and the Barn" loading="lazy">
+      <div class="post-turn" aria-hidden="true"><svg viewBox="0 0 32 24"><use href="#i-forge-c" transform="matrix(-1 0 0 1 32 0)"/></svg><span>drag to turn</span><svg viewBox="0 0 32 24"><use href="#i-forge-c"/></svg></div>
+      <figure class="post-real">
+        <img src="img/signpost.webp" width="1090" height="1600" alt="" loading="lazy">
+        <figcaption>The real one, in the garden</figcaption>
+      </figure>
+    </div>
+    <div class="post-card" aria-live="polite">
+      <div class="pc-arrows">
+        <button class="puck puck-sm" type="button" data-step="-1" aria-label="Previous event"><svg viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge" transform="matrix(-1 0 0 1 32 0)"/></svg></button>
+        <p class="pc-count"><b class="num" id="pc-i">01</b> / <span class="num">10</span></p>
+        <button class="puck puck-sm" type="button" data-step="1" aria-label="Next event"><svg viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge"/></svg></button>
+      </div>
+      <h3 id="pc-title">Weddings</h3>
+      <p id="pc-text">Small, intimate weddings of up to 60 guests, at long wooden tables under the fairy lights and chandeliers.</p>
+      <a class="btn btn-red" id="pc-go" href="#enquire"><span>Plan a wedding</span><svg class="forge" viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge-c"/></svg></a>
+      <ul class="ev-list" aria-label="All events">
+        <li><button type="button" data-ev="0">Weddings</button></li>
+        <li><button type="button" data-ev="1">Engagements</button></li>
+        <li><button type="button" data-ev="2">Kitchen teas</button></li>
+        <li><button type="button" data-ev="3">Baby showers</button></li>
+        <li><button type="button" data-ev="4">Birthdays</button></li>
+        <li><button type="button" data-ev="5">Anniversaries</button></li>
+        <li><button type="button" data-ev="6">Christenings</button></li>
+        <li><button type="button" data-ev="7">Year-end functions</button></li>
+        <li><button type="button" data-ev="8">Conferences</button></li>
+        <li><button type="button" data-ev="9">Workshops</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY: through the sliding barn doors -->
+<section class="doors" id="doors" aria-labelledby="doors-h">
+  <div class="doors-stage">
+    <div class="doors-cap">
+      <p class="eyebrow">Through the doors</p>
+      <h2 id="doors-h">Come and look inside</h2>
+      <p class="dc-count"><b class="num" id="dc-i">01</b> <span>/ 07</span></p>
+      <div class="dc-texts" aria-live="polite">
+        <h3 id="dc-title">The hall</h3>
+        <p id="dc-line">The sweetheart table under the fairy-light wall, with towers of white flowers either side.</p>
+      </div>
+      <nav class="dw-tabs" aria-label="Rooms"><button type="button" aria-current="true" aria-label="Show the hall"><i aria-hidden="true"></i><span>The hall</span></button><button type="button" aria-label="Show the long table"><i aria-hidden="true"></i><span>The long table</span></button><button type="button" aria-label="Show a tea party"><i aria-hidden="true"></i><span>A tea party</span></button><button type="button" aria-label="Show the cake table"><i aria-hidden="true"></i><span>The cake table</span></button><button type="button" aria-label="Show the coffee bar"><i aria-hidden="true"></i><span>The coffee bar</span></button><button type="button" aria-label="Show the playhouses"><i aria-hidden="true"></i><span>The playhouses</span></button><button type="button" aria-label="Show the donkeys"><i aria-hidden="true"></i><span>The donkeys</span></button></nav>
+      <button class="btn btn-line btn-sm dc-all" type="button" data-lb="0"><span>See every photo</span></button>
+    </div>
+    <div class="doorway">
+      <canvas class="dw-rail" aria-hidden="true"></canvas>
+      <div class="dw-frame">
+        <button class="dw-photos" type="button" aria-label="Open this photo full size">
+          <img src="img/hall-sweetheart.webp" width="1600" height="1214" alt="The sweetheart table set in front of a wall of fairy lights, with tall white flower arrangements on both sides" loading="lazy">
+          <img src="img/long-table.webp" width="740" height="1600" alt="A long table set with white plates, glasses and a runner of greenery, under white ceiling drapes" loading="lazy">
+          <img src="img/pink-table.webp" width="1600" height="1068" alt="A kitchen tea table with pink-rose teacups on pink charger plates, a lace runner and paper napkin cones" loading="lazy">
+          <img src="img/cupcakes.webp" width="1200" height="1600" alt="A wedding cake on a stand of wood slices with succulents, above tiers of white-iced cupcakes, against a face-brick wall" loading="lazy">
+          <img src="img/brick-room.webp" width="1452" height="1600" alt="The coffee bar corner: a face-brick wall, a counter under a little tin roof, a wine barrel and hessian sacks" loading="lazy">
+          <img src="img/playhouses.webp" width="1600" height="1068" alt="A row of little blue wooden playhouses with white picket fences and carriage lamps in the garden" loading="lazy">
+          <img src="img/donkey.webp" width="1600" height="1030" alt="One of The Barn's donkeys standing at the fence in the paddock" loading="lazy">
+        </button>
+      </div>
+      <div class="dw-doors" aria-hidden="true">
+        <div class="dw-door dw-l"><i class="dw-dark"></i></div>
+        <div class="dw-door dw-r"><i class="dw-dark"></i></div>
+      </div>
+      <canvas class="dw-post dw-pl" aria-hidden="true"></canvas>
+      <canvas class="dw-post dw-pr" aria-hidden="true"></canvas>
+      <div class="dw-sill" aria-hidden="true"></div>
+      <div class="dw-track" aria-hidden="true"><span class="dw-groove"><i style="left:0.000%"></i><i style="left:16.667%"></i><i style="left:33.333%"></i><i style="left:50.000%"></i><i style="left:66.667%"></i><i style="left:83.333%"></i><i style="left:100.000%"></i><b class="dw-fill"></b></span><b class="dw-knob"></b></div>
+      <div class="dw-nav">
+        <button class="puck dw-prev" type="button" aria-label="Previous room"><svg viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge" transform="matrix(-1 0 0 1 32 0)"/></svg></button>
+        <p class="dw-caption" aria-hidden="true">The hall</p>
+        <button class="puck dw-next" type="button" aria-label="Next room"><svg viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge"/></svg></button>
+      </div>
+      <p class="bf-hint dw-cue" aria-hidden="true"><svg class="bh-l" viewBox="0 0 32 24"><use href="#i-forge-c" transform="matrix(-1 0 0 1 32 0)"/></svg><span><b>Slide the doors</b> <b>yourself</b></span><svg class="bh-r" viewBox="0 0 32 24"><use href="#i-forge-c"/></svg></p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS: place cards on the table -->
+<section class="words" id="words" aria-labelledby="words-h">
+  <div class="wrap">
+    <p class="eyebrow">Guests' words</p>
+    <h2 id="words-h" class="rise"><span>A place card</span> <span>for every guest</span></h2>
+    <div class="score">
+      <p><b class="num">4.7</b> <span>out of 5 on Google from 92 reviews</span></p>
+      <p><b class="num">100%</b> <span>recommend on Facebook (13 reviews)</span></p>
+    </div>
+    <ul class="cards">
+      <li class="pcard"><div class="pc-fold" aria-hidden="true"></div><p class="pc-name">Petro S.</p><blockquote>&ldquo;Had my daughter&rsquo;s wedding at The Barn. The venue was beautifully decorated. A huge thank you to the owners&hellip;&rdquo;</blockquote><p class="pc-src">Facebook recommendation</p></li>
+      <li class="pcard"><div class="pc-fold" aria-hidden="true"></div><p class="pc-name">Elma H.</p><blockquote>&ldquo;We loved the donkeys!&rdquo;</blockquote><p class="pc-src">Google review</p></li>
+      <li class="pcard"><div class="pc-fold" aria-hidden="true"></div><p class="pc-name">Liza V.</p><blockquote lang="af">&ldquo;Simply amazing&hellip; Sal The Barn enige tyd aan enige iemand aanbeveel.&rdquo;</blockquote><p class="pc-src">Facebook recommendation <span class="tr">(&ldquo;Would recommend The Barn to anyone, any time.&rdquo;)</span></p></li>
+    </ul>
+    <p class="fine">Ratings as seen on Google (28 Nov 2026) and Facebook (3 Dec 2026). Reviews shortened, first name and initial only.</p>
+  </div>
+</section>
+
+<!-- ENQUIRE: the invitation -->
+<section class="enquire" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap">
+    <p class="eyebrow">Ask Amelia</p>
+    <h2 id="enq-h" class="rise"><span>Write your</span> <span>invitation</span></h2>
+    <form class="invite" id="invite" novalidate>
+      <p class="inv-text">
+        We would like to hold
+        <label class="blank"><span class="sr">Event</span><select id="f-ev" name="event">
+          <option>a wedding</option><option>an engagement party</option><option>a kitchen tea</option><option>a baby shower</option><option>a birthday party</option><option>an anniversary</option><option>a christening</option><option>a year-end function</option><option>a conference</option><option>a workshop</option></select></label>
+        at The Barn on
+        <label class="blank"><span class="sr">Date</span><input id="f-date" name="date" type="date"></label>
+        for
+        <span class="blank blank-n"><button type="button" class="step" data-n="-1" aria-label="Fewer guests">&minus;</button><label><span class="sr">Number of guests</span><input id="f-n" name="guests" type="number" inputmode="numeric" min="1" max="200" value="30"></label><button type="button" class="step" data-n="1" aria-label="More guests">+</button></span>
+        guests. My name is
+        <label class="blank"><span class="sr">Your name</span><input id="f-name" name="name" type="text" autocomplete="given-name" placeholder="your name"></label>.
+      </p>
+      <svg class="fan" viewBox="0 0 320 150" aria-hidden="true"><path class="fan-roof" d="M6 140 160 10l154 130"/><g class="fan-panes"></g><path class="fan-sill" d="M18 141h284"/></svg>
+      <p class="chair-say" id="chair-say" aria-live="polite">30 guests: half the barn.</p>
+      <div class="inv-go">
+        <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Send it on WhatsApp</span></button>
+        <a class="btn btn-line" href="tel:+27824535814"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>Or call Amelia</span></a>
+        <a class="mail" id="f-mail" href="mailto:amelia@barnvaal.co.za">Email instead</a>
+      </div>
+      <p class="fine">Nothing is stored on this site. The button opens WhatsApp on your phone with this message ready; you decide whether to send it.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER: the guest book -->
+<footer class="book" id="visit">
+  <div class="book-wrap">
+    <div class="page page-l">
+      <p class="eyebrow">Visit</p>
+      <h2>Find The Barn</h2>
+      <address>7 Vaal Drive, Mantervrede AH<br>corner of Vaal and Hally Road<br>Vanderbijlpark, 1911</address>
+      <table class="hours" aria-label="Opening hours">
+        <tr data-d="1"><th>Monday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="2"><th>Tuesday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="3"><th>Wednesday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="4"><th>Thursday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="5"><th>Friday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="6"><th>Saturday</th><td>09:00&ndash;16:00</td></tr>
+        <tr data-d="0"><th>Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="fine">Hours as listed on Google. Phone Amelia to confirm viewings and event days.</p>
+      <div class="map" id="map">
+        <button class="map-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Show the map</span><small>Loads Google Maps</small></button>
+        <a class="map-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=-26.7231622,27.8166115">Directions in Google Maps</a>
+      </div>
+    </div>
+    <div class="page page-r">
+      <p class="eyebrow">The guest book</p>
+      <h2>Sign the guest book</h2>
+      <p>Tell Amelia what you are planning. She answers on WhatsApp, by phone or by email.</p>
+      <div class="book-calls">
+        <a class="btn btn-wa" href="https://wa.me/27824535814?text=Hi%20Amelia%2C%20I%27d%20like%20to%20ask%20about%20The%20Barn." data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp 082 453 5814</span></a>
+        <a class="btn btn-line" href="tel:+27824535814"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Amelia</span></a>
+        <a class="mail" href="mailto:amelia@barnvaal.co.za">amelia@barnvaal.co.za</a>
+        <a class="mail" href="https://www.facebook.com/VaalVenue/" rel="noopener">The Barn on Facebook</a>
+      </div>
+      <div class="signed" aria-hidden="true"><span>Where memories are made</span></div>
+      <p class="popia"><b>Your privacy (POPIA).</b> This site sets no cookies and stores nothing about you. An enquiry goes from your own phone to Amelia only when you press send in WhatsApp or your email. The map loads from Google only when you tap it, and Google may then set its own cookies.</p>
+      <p class="credit">&copy; 2026 The Barn (Vanderbijlpark) &middot; Website by <b>NFC Software Solutions</b> &middot; <span class="demo-flag">Demo preview</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Photo viewer -->
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="round lb-x" type="button" data-lbx aria-label="Close the photo viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="round lb-p" type="button" data-lbs="-1" aria-label="Previous photo"><svg class="forge" viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge-c" transform="matrix(-1 0 0 1 32 0)"/></svg></button>
+  <button class="round lb-n" type="button" data-lbs="1" aria-label="Next photo"><svg class="forge" viewBox="0 0 32 24" aria-hidden="true"><use href="#i-forge-c"/></svg></button>
+  <p class="lb-i num" id="lb-i"></p>
+</dialog>
+
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-barn" viewBox="0 0 120 64">
+    <g style="stroke:var(--bm-ink);stroke-linejoin:round;stroke-linecap:round;fill:none">
+      <path d="M17 37 60 16l43 21v21H17z" style="fill:var(--bm-fill);stroke-width:2.4"/>
+      <path d="M25 37h70M25 37v21M95 37v21M33 40v18M40 40v4M80 40v4M87 40v18" style="stroke-width:1;opacity:.55"/>
+      <path d="M39 34 60 23.5 81 34z" style="stroke-width:1.6"/>
+      <path d="M46.5 34v-6.7M53.5 34v-10M60 34V23.5M66.5 34v-10M73.5 34v-6.7M42 30.5h36" style="stroke-width:1"/>
+      <path d="M26 44h12v6H26zM82 44h12v6H82zM32 44v6M88 44v6" style="stroke-width:1.3"/>
+      <path d="M46 40h28v18H46zM60 40v18M46 40l14 18M60 40 46 58M60 40l14 18M74 40 60 58" style="stroke-width:1.5"/>
+      <path d="M7 40 60 13.5 113 40" style="stroke-width:3.4"/>
+      <path d="M9 58.5h102" style="stroke-width:1.6"/>
+    </g>
+    <path d="M55 15.5V8.2h10v7.3z" style="fill:var(--bm-red);stroke:var(--bm-ink);stroke-width:1.1;stroke-linejoin:round"/>
+    <path d="M53 8.6 60 3l7 5.6z" style="fill:var(--bm-red);stroke:var(--bm-ink);stroke-width:1.1;stroke-linejoin:round"/>
+    <path d="M57.6 10.2v3.8M60 10.2v3.8M62.4 10.2v3.8" style="stroke:var(--bm-ink);stroke-width:.8;opacity:.7"/>
+  </symbol>
+  <linearGradient id="g-iron" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d6762"/><stop offset=".45" stop-color="#2e2a27"/><stop offset="1" stop-color="#121010"/></linearGradient>
+  <symbol id="i-forge" viewBox="0 0 32 24"><path d="M2.5 7.2 6.6 12l-4.1 4.8h3.3L9.4 12 5.8 7.2zM8.6 10.6h11.2l.9-1.3v5.4l-.9-1.3H8.6z" style="fill:url(#g-iron)"/><path d="M19.8 4.6 30 12l-10.2 7.4 1.9-7.4z" style="fill:url(#g-iron);stroke:#0d0b0a;stroke-width:.5;stroke-linejoin:round"/><circle cx="13.2" cy="12" r="1.25" style="fill:#8c8580"/><path d="M8.6 10.9h11" style="stroke:rgba(255,255,255,.28);stroke-width:.45"/></symbol>
+  <symbol id="i-forge-c" viewBox="0 0 32 24"><g style="fill:currentColor;stroke:none"><path d="M2.5 7.2 6.6 12l-4.1 4.8h3.3L9.4 12 5.8 7.2zM8.6 10.6h11.2l.9-1.3v5.4l-.9-1.3H8.6zM19.8 4.6 30 12l-10.2 7.4 1.9-7.4z"/></g><circle cx="13.2" cy="12" r="1.25" style="fill:rgba(0,0,0,.45);stroke:none"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" style="fill:currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M12 2.6a6.3 6.3 0 0 0-3.9 11.3c.8.7 1.2 1.6 1.3 2.6h5.2c.1-1 .5-1.9 1.3-2.6A6.3 6.3 0 0 0 12 2.6z" style="fill:currentColor"/><path d="M10.2 13.6 11 9.4l1 2.2 1-2.2.8 4.2" style="fill:none;stroke:rgba(90,40,0,.55);stroke-width:.9;stroke-linejoin:round"/><path d="M9.4 17.6h5.2M9.6 19.4h4.8M10.6 21.2h2.8" style="fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;opacity:.75"/></symbol>
+  <symbol id="i-string" viewBox="0 0 30 16"><path d="M1 2q7 8 14 0q7 8 14 0" style="fill:none;stroke:currentColor;stroke-width:1;opacity:.6"/><g style="fill:currentColor"><ellipse cx="8" cy="8.4" rx="1.8" ry="2.4"/><ellipse cx="15" cy="4.4" rx="1.8" ry="2.4"/><ellipse cx="22" cy="8.4" rx="1.8" ry="2.4"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3a7.9 7.9 0 1 1 6.9 3.7zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 2.8 9 2.3l2 4.6-1.7 1.4a12 12 0 0 0 6.4 6.4l1.4-1.7 4.6 2-.5 2.4a2.5 2.5 0 0 1-2.6 2A17.6 17.6 0 0 1 2.4 5.4a2.5 2.5 0 0 1 2-2.6z"/></symbol>
+</svg>
+
+<script src="js/barnwood.js"></script>
+<script src="js/site.js"></script>
+<script type="module" src="js/post.js"></script>
+</body>
+</html>
